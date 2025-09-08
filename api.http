@@ -1,0 +1,71 @@
+POST http://localhost:8000/bands/
+Content-Type: application/json
+
+{
+  "name": "Junoon",
+  "genre": "electronic"
+}
+
+###
+GET http://localhost:8000/bands/
+
+###
+GET http://localhost:8000/bands/?genre=rock&has_albums=true
+
+###
+GET http://localhost:8000/bands/?genre=electronic
+
+###
+POST http://localhost:8000/bands/
+Content-Type: application/json
+
+{
+  "name": "Junoon",
+  "genre": "ELECTRONIC"
+}
+
+###
+GET http://localhost:8000/bands/?q=Juno
+
+###
+GET http://localhost:8000/bands/?q=Junooononnn
+
+###
+POST http://localhost:8000/bands/
+Content-Type: application/json
+
+{
+  "name": "Junoon",
+  "genre": "electronic"
+}
+
+###
+POST http://localhost:8000/bands/
+Content-Type: application/json
+
+{
+  "name": "Sahil",
+  "genre": "rock",
+  "albums": [
+    {
+      "title": "Azadi",
+      "release_year": "1997-01-01"
+    },
+    {
+      "title": "Inquilaab",
+      "release_year": "1996-01-01"
+    }
+  ]
+}
+
+###
+GET http://localhost:8000/bands
+
+###
+GET http://localhost:8000/bands/?genre=electronic
+
+###
+GET http://localhost:8000/bands/?genre=rock&has_albums=true
+
+###
+GET http://localhost:8000/bands/?q=sah
